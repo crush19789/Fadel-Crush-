@@ -1,11 +1,1 @@
-from PIL import Image, ImageDraw
-img = Image.open("/mnt/data/Screenshot_20261218-124814.jpg").convert("RGB")
-d = ImageDraw.Draw(img)
-# Pencil icon is in the file toolbar, near the right edge.
-d.ellipse((607, 330, 633, 366), outline=(255, 0, 0), width=5)
-d.line((565, 420, 615, 365), fill=(255, 0, 0), width=8)
-d.polygon([(615,365),(596,373),(609,386)], fill=(255,0,0))
-out="/mnt/data/fadel_pronos_pencil_arrow.jpg"
-img.save(out, quality=95)
-print(out)
 
